@@ -6,6 +6,9 @@ export function SearchResults() {
   if (status === "error") {
     return <p style={{ color: "red" }}>{error}</p>;
   }
+  if (status === "loading") {
+    return <p>Loading Records...</p>;
+  }
 
   const columns = [
     "User ID",

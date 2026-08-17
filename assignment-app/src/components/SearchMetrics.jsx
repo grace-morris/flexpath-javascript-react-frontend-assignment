@@ -51,7 +51,7 @@ export function SearchMetrics() {
         );
         return (
           <div className="col" key={metric.field}>
-            <div className="card h-100" key={metric.field}>
+            <div className="card h-100">
               <div className="card-body text-center">
                 <h5 className="card-title">{metric.label}</h5>
                 <p className="card-text">

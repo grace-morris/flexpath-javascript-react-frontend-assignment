@@ -107,7 +107,6 @@ function Home() {
 }
 
 function Search() {
-  const { results } = useSearchResults();
   return (
     <div className="container mt-5">
       <div className="row">
